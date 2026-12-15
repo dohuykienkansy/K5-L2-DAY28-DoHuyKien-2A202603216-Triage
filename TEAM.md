@@ -1,11 +1,11 @@
 # Thành viên và phân công · Day 28
 
-- Tên nhóm
-- Mã nhóm dùng cho evalkit và giao diện
+- Tên nhóm: Cá nhân — Đỗ Huy Kiên (K5-L2)
+- Mã nhóm dùng cho evalkit và giao diện: `2A202603216`
 
 | Họ và tên | MSSV | Vai trò | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Đỗ Huy Kiên | 2A202603216 | Cá nhân (kiêm P1–P5) | Tự thực hiện toàn bộ T1–T7 và phần nâng cao: tái lập số liệu (`metrics_repro.md`), cắt lát (`slices.md`), phân loại 40 episode (`triage.json`, `sample40.json`), sửa nhãn (`fixes.csv`), báo cáo & quyết định (`group_report.md`, `2A202603216_DoHuyKien.md`, `decision.md`, `present.pdf`), tính năng CVAT (`cvat_features.md`, `src/tinh-nang/`) |
 
 | Mã | Vai trò | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
